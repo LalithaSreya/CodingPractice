@@ -5,5 +5,4 @@ class Solution:
             req = target - nums[i]
             if req in seen:
                 return [seen[req],i]
-            seen[nums[i]]=i
-        
+            seen[nums[i]] = i        
