@@ -21,4 +21,4 @@ class Solution:
         # If one list still has nodes left, append them
         tail.next = list1 if list1 else list2
         
-        return dummy.next    # Return the merged list head
+        return dummy.next    # Return the merged list head'''
