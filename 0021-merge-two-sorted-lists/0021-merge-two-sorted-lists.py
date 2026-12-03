@@ -6,19 +6,21 @@
 
 class Solution:
     def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:
-        dummy = ListNode()   # Temporary starter node
-        tail = dummy         # Pointer to build the list
-        
-        while list1 and list2:
-            if list1.val < list2.val:
-                tail.next = list1
-                list1 = list1.next
+        p1 = list1
+        p2 = list2
+        dummy = ListNode(0)
+        curr = dummy
+        while p1 and p2:
+            if p1.val <= p2.val:
+                curr.next = p1
+                p1 = p1.next
             else:
-                tail.next = list2
-                list2 = list2.next
-            tail = tail.next
-        
-        # If one list still has nodes left, append them
-        tail.next = list1 if list1 else list2
-        
-        return dummy.next    # Return the merged list head'''
+                curr.next = p2
+                p2 = p2.next
+            curr = curr.next
+        #add remaining elements
+        if p1:
+            curr.next = p1
+        else:
+            curr.next = p2
+        return dummy.next
