@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/LalithaSreya/CodingPractice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/LalithaSreya/CodingPractice/tree/master/0015-3sum) |
 | [0141-linked-list-cycle](https://github.com/LalithaSreya/CodingPractice/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0202-happy-number) |
 | [0876-middle-of-the-linked-list](https://github.com/LalithaSreya/CodingPractice/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/LalithaSreya/CodingPractice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/LalithaSreya/CodingPractice/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/LalithaSreya/CodingPractice/tree/master/0242-valid-anagram) |
 ## String
 |  |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/LalithaSreya/CodingPractice/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0202-happy-number) |
 ## Stack
 |  |
 | ------- |
@@ -87,4 +90,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/LalithaSreya/CodingPractice/tree/master/0215-kth-largest-element-in-an-array) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
