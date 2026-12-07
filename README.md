@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/LalithaSreya/CodingPractice/tree/master/0015-3sum) |
 | [0141-linked-list-cycle](https://github.com/LalithaSreya/CodingPractice/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/LalithaSreya/CodingPractice/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/LalithaSreya/CodingPractice/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
@@ -60,11 +61,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/LalithaSreya/CodingPractice/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/LalithaSreya/CodingPractice/tree/master/0141-linked-list-cycle) |
+| [0234-palindrome-linked-list](https://github.com/LalithaSreya/CodingPractice/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/LalithaSreya/CodingPractice/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/LalithaSreya/CodingPractice/tree/master/0021-merge-two-sorted-lists) |
+| [0234-palindrome-linked-list](https://github.com/LalithaSreya/CodingPractice/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -74,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/LalithaSreya/CodingPractice/tree/master/0020-valid-parentheses) |
+| [0234-palindrome-linked-list](https://github.com/LalithaSreya/CodingPractice/tree/master/0234-palindrome-linked-list) |
 ## Bracket Sequences
 |  |
 | ------- |
