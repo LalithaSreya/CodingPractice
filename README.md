@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/LalithaSreya/CodingPractice/tree/master/0021-merge-two-sorted-lists) |
 | [0234-palindrome-linked-list](https://github.com/LalithaSreya/CodingPractice/tree/master/0234-palindrome-linked-list) |
+| [0509-fibonacci-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0202-happy-number) |
+| [0509-fibonacci-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0509-fibonacci-number) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -136,4 +138,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/LalithaSreya/CodingPractice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/LalithaSreya/CodingPractice/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/LalithaSreya/CodingPractice/tree/master/0104-maximum-depth-of-binary-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
