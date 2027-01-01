@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/LalithaSreya/CodingPractice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/LalithaSreya/CodingPractice/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/LalithaSreya/CodingPractice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0169-majority-element](https://github.com/LalithaSreya/CodingPractice/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/LalithaSreya/CodingPractice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/LalithaSreya/CodingPractice/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/LalithaSreya/CodingPractice/tree/master/0215-kth-largest-element-in-an-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/LalithaSreya/CodingPractice/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/LalithaSreya/CodingPractice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/LalithaSreya/CodingPractice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/LalithaSreya/CodingPractice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/LalithaSreya/CodingPractice/tree/master/0347-top-k-frequent-elements) |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/LalithaSreya/CodingPractice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/LalithaSreya/CodingPractice/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/LalithaSreya/CodingPractice/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/LalithaSreya/CodingPractice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/LalithaSreya/CodingPractice/tree/master/0347-top-k-frequent-elements) |
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/LalithaSreya/CodingPractice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/LalithaSreya/CodingPractice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/LalithaSreya/CodingPractice/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
@@ -123,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/LalithaSreya/CodingPractice/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/LalithaSreya/CodingPractice/tree/master/0347-top-k-frequent-elements) |
 ## Tree
 |  |
@@ -159,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/LalithaSreya/CodingPractice/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/LalithaSreya/CodingPractice/tree/master/0509-fibonacci-number) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/LalithaSreya/CodingPractice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
